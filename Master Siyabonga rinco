@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Master Siyabonga Rinco | Tiling, Plumbing & Aluminium</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    font-size: 18px;
+    color: #ccc;
+}
+
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.cta {
+    background: #111;
+    color: white;
+    padding: 30px 20px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    background: gold;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Master Siyabonga Rinco</h1>
+<p>Professional Tiling | Plumbing | Aluminium Services</p>
+</header>
+
+<div class="section">
+<h2>Our Services</h2>
+
+<div class="services">
+    <div class="card">
+        <h3>Tiling</h3>
+        <p>Floor & wall tiling, bathroom renovations, kitchen tiling and more.</p>
+    </div>
+
+    <div class="card">
+        <h3>Plumbing</h3>
+        <p>Leak repairs, pipe installations, geyser connections & maintenance.</p>
+    </div>
+
+    <div class="card">
+        <h3>Aluminium</h3>
+        <p>Windows, sliding doors, shopfronts & custom aluminium installations.</p>
+    </div>
+</div>
+</div>
+
+<div class="section">
+<h2>Contact Information</h2>
+<p><strong>Phone:</strong> 062 048 3364</p>
+<p><strong>Email:</strong> mrinco73@gmail.com</p>
+<p><strong>Address:</strong> 3462 Thisa Street, Diepsloot Ext 6, Randburg, Gauteng, 2189</p>
+</div>
+
+<div class="cta">
+<h2>Need Professional Service?</h2>
+<p>Contact us today for a free quotation.</p>
+<button onclick="window.location.href='https://wa.me/27620483364'">
+WhatsApp Now
+</button>
+</div>
+
+<footer>
+<p>© 2026 Master Siyabonga Rinco. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
